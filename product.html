@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | CURATED.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CURATED.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html" class="active">Shop</a></li>
+                <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container fade-in">
+        <div class="product-grid">
+            <div class="product-media">
+                <div id="main-image-view" class="img-placeholder large zoom-effect">
+                    <span id="active-product-tag">Desk Mat Preview</span>
+                </div>
+                <div class="gallery-thumbs">
+                    <button class="thumb-btn active" data-view="Front View">Front</button>
+                    <button class="thumb-btn" data-view="Texture Detail">Texture</button>
+                    <button class="thumb-btn" data-view="Setup Context">Setup</button>
+                </div>
+            </div>
+
+            <div class="product-details">
+                <span class="product-category">DESK ESSENTIALS</span>
+                <h1 id="product-title">Minimalist Leather Desk Mat</h1>
+                <p id="product-price" class="price">$45.00 NZD</p>
+                
+                <p id="product-desc" class="description">
+                    Upgrade your desk setup with our ultra-smooth vegan leather desk mat. Features a non-slip felt base, water-resistant surface coating, and subtle border stitching.
+                </p>
+
+                <ul class="specs-list">
+                    <li><strong>Dimensions:</strong> 900mm x 400mm</li>
+                    <li><strong>Material:</strong> PU Vegan Leather</li>
+                    <li><strong>Base:</strong> Anti-slip Suede</li>
+                </ul>
+
+                <div class="quantity-control">
+                    <label for="quantity">Quantity:</label>
+                    <div class="qty-btn-group">
+                        <button type="button" id="qty-minus" class="qty-btn">-</button>
+                        <input type="number" id="quantity" value="1" min="1" readonly>
+                        <button type="button" id="qty-plus" class="qty-btn">+</button>
+                    </div>
+                    <span id="subtotal-preview" class="subtotal-hint">$45.00 NZD</span>
+                </div>
+
+                <button id="add-to-cart-btn" class="btn primary-btn full-width">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="toast" class="toast">Item added to your cart</div>
+
+    <footer>
+        <div class="main-container">
+            <p>&copy; 2026 CURATED. All rights reserved. Designed for NCEA DT L3.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

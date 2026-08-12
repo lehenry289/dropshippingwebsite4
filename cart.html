@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Cart | CURATED.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CURATED.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="product.html">Shop</a></li>
+                <li><a href="cart.html" class="active">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-container fade-in">
+        <h1>Your Cart</h1>
+        
+        <div id="cart-wrapper">
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Subtotal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items">
+                    </tbody>
+            </table>
+
+            <div class="cart-summary">
+                <div class="summary-box">
+                    <h3>Order Summary</h3>
+                    <div class="summary-row">
+                        <span>Total:</span>
+                        <span id="cart-total-price">$0.00 NZD</span>
+                    </div>
+                    <button id="clear-cart-btn" class="btn secondary-btn full-width">Clear Cart</button>
+                    <button id="checkout-btn" class="btn primary-btn full-width" style="margin-top: 10px;">Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="empty-cart-msg" class="empty-msg hidden">
+            <p style="margin-bottom: 20px; color: var(--text-muted);">Your cart is currently empty.</p>
+            <a href="product.html" class="btn primary-btn">Return to Shop</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="main-container">
+            <p>&copy; 2026 CURATED. All rights reserved. Designed for NCEA DT L3.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
